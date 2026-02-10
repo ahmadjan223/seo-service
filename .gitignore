@@ -1,0 +1,5 @@
+/.github
+.env
+venv/
+__pycache__/
+markazqa-36bbe-e38336031dd1.json
